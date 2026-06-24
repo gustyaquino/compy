@@ -1,0 +1,23 @@
+# Personal config (use config.sample.json as a template)
+config.json
+
+# Claude Code
+.claude/
+CLAUDE.md
+
+# Run output — keep the directory itself via results/.gitkeep
+results/*
+!results/.gitkeep
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Package / build
+*.egg-info/
+dist/
+build/
+.eggs/

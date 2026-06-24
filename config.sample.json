@@ -1,0 +1,9 @@
+{
+    "base_dir": "/path/to/your/projects",
+    "file_path": "path/to/some/file.txt",
+    "projects": [
+        "ProjectA",
+        "ProjectB",
+        "ProjectC"
+    ]
+}
